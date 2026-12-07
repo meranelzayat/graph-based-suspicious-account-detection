@@ -204,10 +204,6 @@ Graph-Based-Detection-of-Suspicious-Accounts/
 │   ├── S7_Account_Nodes.csv
 │   └── S7_Interaction_Edges.csv
 │
-├── results/
-│   ├── model_comparison.csv
-│   └── graph_features.csv
-│
 ├── visualizations/
 │   ├── degree_distribution.png
 │   └── community_detection.png
